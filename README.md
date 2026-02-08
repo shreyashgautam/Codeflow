@@ -9,8 +9,6 @@
 
 CodeFlow analyzes your Git repository to find code hotspots, track evolution patterns, and scan for security vulnerabilities - all in one powerful CLI tool.
 
-![CodeFlow Demo](https://via.placeholder.com/800x400/1a1a1a/00ff00?text=CodeFlow+Demo)
-
 ---
 
 ## ✨ Key Features
