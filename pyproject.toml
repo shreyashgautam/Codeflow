@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codeflow"
+version = "2.3.0"
+description = "CLI-Based Codebase Evolution Analyzer - Software Evolution Intelligence Tool"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Software Evolution Research"}
+]
+keywords = ["git", "analysis", "evolution", "metrics", "cli", "codebase"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Version Control :: Git",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: MacOS",
+]
+dependencies = [
+    "click>=8.1.7",
+    "rich>=13.7.0",
+    "gitpython>=3.1.40",
+    "python-dateutil>=2.8.2",
+]
+
+[project.urls]
+Repository = "https://github.com/yourusername/codeflow"
+Documentation = "https://github.com/yourusername/codeflow/blob/main/README.md"
+
+[project.scripts]
+codeflow = "codeflow.main:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["codeflow*"]
+exclude = ["tests*"]
